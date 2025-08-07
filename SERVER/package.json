@@ -1,0 +1,19 @@
+{
+  "name": "3ds_to_discord_connecter",
+  "version": "0.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "test": "node pre.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ss2552/3DS_to_DISCORD_CONNECTER.git"
+  },
+  "author": "esu",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ss2552/3DS_to_DISCORD_CONNECTER/issues"
+  },
+  "homepage": "https://github.com/ss2552/3DS_to_DISCORD_CONNECTER#readme"
+}
